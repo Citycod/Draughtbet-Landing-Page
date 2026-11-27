@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DraughtBet</title>
 <script src="./_runtime/react.js"></script>
 <script src="./_runtime/react-dom.js"></script>
@@ -35,7 +36,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #26E6
 .rv-pre.lift{transition:opacity 0.85s cubic-bezier(0.2,0.7,0.2,1),transform 0.85s cubic-bezier(0.2,0.7,0.2,1),translate 0.25s ease,border-color 0.25s ease}
 #scroll-bar{transform-origin:left center}
 .lift{transition:translate 0.25s ease,border-color 0.25s ease}
+@media (hover: hover){
 .lift:hover{translate:0 -5px;border-color:#18C986}
+}
 .marq{animation:marquee 34s linear infinite}
 @keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-18px) rotate(2deg)}}
 .flt{animation:float 6s ease-in-out infinite}
@@ -55,6 +58,85 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #26E6
 .a3c{animation:m3c 4.5s ease infinite}
 .ring-live{animation:beat 2s ease-out infinite}
 input[type=range]{accent-color:#18C986}
+@media (max-width: 1068px){
+.moment-card{margin-top:0 !important}
+}
+@media (max-width: 768px){
+.rv-pre.rv-l:not(.rv-in),.rv-pre.rv-r:not(.rv-in){transform:translateY(24px)}
+.nav-inner{padding:10px 16px !important;gap:0 12px !important}
+.nav-brand{font-size:19px !important}
+.nav-toggle{display:inline-flex !important;align-items:center;justify-content:center;margin-left:auto}
+.nav-right{display:none !important;width:100%;flex-direction:column !important;align-items:stretch !important;gap:0 !important;padding:8px 0 12px;border-top:1px solid #132638;margin-top:10px}
+.nav-right.is-open{display:flex !important}
+.nav-links-group{flex-direction:column !important;align-items:stretch !important;gap:0 !important;width:100%}
+.nav-links-group a{padding:12px 0 !important;font-size:15px !important;border-bottom:1px solid #132638;display:block}
+.nav-cta{margin-top:12px;text-align:center;padding:12px 16px !important;font-size:15px !important;border-radius:10px !important}
+.sec-anchor{scroll-margin-top:64px !important}
+.sec-hero{padding:24px 16px 48px !important;gap:28px !important}
+.hero-copy,.hero-vis{flex:1 1 100% !important}
+.hero-copy{gap:16px !important}
+.hero-title{font-size:clamp(32px, 8.8vw, 44px) !important;overflow-wrap:break-word}
+.hero-sub{font-size:15.5px !important;line-height:1.5 !important}
+.hero-glow{inset:-8px !important}
+.hero-board-box{max-width:340px !important}
+.match-card{padding:14px 16px !important;gap:10px !important;margin-top:-12px !important;border-radius:14px !important}
+.match-row{flex-wrap:wrap !important;gap:6px 10px !important}
+.match-stake{font-size:16px !important}
+.marq-strip{padding:12px 12px !important;gap:20px !important;font-size:11.5px !important}
+.story-sec{height:420vh !important}
+.story-sticky{height:100dvh !important}
+.story-overlay{padding:68px 16px 14px !important}
+.story-top{flex-direction:column !important;gap:8px 12px !important}
+.story-top h2{font-size:clamp(21px, 5.6vw, 28px) !important;line-height:1.08 !important;overflow-wrap:break-word}
+.story-hud{width:100% !important;min-width:0 !important;padding:10px 12px !important;gap:4px 12px !important;flex-direction:row !important;flex-wrap:wrap !important;align-items:center !important;justify-content:space-between !important;border-radius:12px !important}
+.hud-row{gap:6px !important}
+.hud-amt{font-size:15px !important}
+.hud-note{width:100%;font-size:10px !important}
+.story-bottom{max-width:100% !important;gap:10px !important}
+.story-caps{display:grid !important;height:auto !important;min-height:0 !important}
+.story-cap{position:relative !important;grid-area:1 / 1 !important;align-self:end !important;left:auto !important;right:auto !important;bottom:auto !important;padding:12px 14px !important;gap:6px !important;border-radius:12px !important}
+.story-cap h3{font-size:18px !important;line-height:1.18 !important}
+.story-cap p{font-size:13px !important;line-height:1.45 !important}
+.story-hint{top:68px !important;right:16px !important;bottom:auto !important;font-size:11px !important}
+.sec-pad{padding:52px 16px !important;gap:24px !important}
+.sec-pad h2{font-size:clamp(24px, 6.8vw, 34px) !important;line-height:1.08 !important;overflow-wrap:break-word}
+.moments-grid{gap:14px !important}
+.moment-card{flex:1 1 calc(50% - 7px) !important}
+.moment-box{aspect-ratio:4 / 3 !important;border-radius:14px !important}
+.moment-caption{left:12px !important;right:12px !important;bottom:12px !important;gap:4px !important}
+.moment-title{font-size:17px !important;line-height:1.15 !important}
+.rule-card,.tier-card{flex:1 1 100% !important;padding:18px 16px !important;gap:12px !important;border-radius:14px !important}
+.tier-card h3{font-size:22px !important}
+.stake-left,.stake-right,.fair-list,.fair-record,.faq-title,.faq-list,.safe-col,.cta-left,.cta-right,.footer-brand{flex:1 1 100% !important}
+.stake-left{gap:16px !important}
+.stake-right{padding:18px 16px !important;gap:16px !important;border-radius:16px !important}
+.coin-row{gap:16px 24px !important;min-height:138px !important;flex-wrap:nowrap !important}
+.coin-stack{width:92px !important;height:134px !important}
+.coin-disc{width:92px !important;height:22px !important}
+.stake-summary-row{flex-wrap:wrap !important;gap:4px 12px !important;font-size:13px !important}
+.pool-total{font-size:24px !important}
+.fair-list{gap:20px !important}
+.fair-item{padding:14px 0 !important}
+.fair-record{padding:18px 16px !important;gap:14px !important;border-radius:14px !important}
+.fair-table{min-width:0 !important;width:100% !important;font-size:12px !important;gap:10px !important}
+.fair-row{gap:4px 12px !important;flex-wrap:wrap !important}
+.faq-wrap{gap:20px !important}
+.faq-btn{padding:16px 0 !important;font-size:15.5px !important;gap:12px !important;text-align:left !important}
+.faq-ans{padding:0 0 16px 0 !important;font-size:14.5px !important;line-height:1.55 !important}
+.safe-card{padding:22px 18px !important;gap:18px !important;border-radius:16px !important}
+.cta-left{gap:18px !important}
+.cta-left h2{font-size:clamp(34px, 9.5vw, 48px) !important}
+.cta-left p{font-size:15.5px !important}
+.cta-crown{width:min(100%, 220px) !important}
+.footer-wrap{padding:28px 16px 36px !important;gap:16px !important}
+.footer-brand{overflow-wrap:break-word}
+}
+@media (max-width: 480px){
+.hero-btns,.cta-btns{width:100%;gap:10px !important}
+.hero-btns > a,.cta-btns > a{flex:1 1 140px;text-align:center;padding:13px 14px !important;font-size:15px !important;box-sizing:border-box}
+.moment-card{flex:1 1 100% !important}
+.moment-box{aspect-ratio:16 / 10 !important}
+}
 @media (prefers-reduced-motion: reduce){
 html{scroll-behavior:auto}
 .load,.rv,.marq,.flt,.a1,.a2,.a2x,.a3,.a3c,.ring-live{animation:none !important}
@@ -67,46 +149,56 @@ html{scroll-behavior:auto}
 
 <!-- NAV -->
 <div style="position: sticky; top: 0; z-index: 20; background: rgba(0,0,0,0.9); border-bottom: 1px solid #132638">
-<div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px">
-<a href="#top" style="display: flex; align-items: center; gap: 10px; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.01em; color: #F5F7FA">
+<div class="nav-inner" style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px">
+<a class="nav-brand" href="#top" onClick="{{closeMenu}}" style="display: flex; align-items: center; gap: 10px; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.01em; color: #F5F7FA">
 <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#18C986"></circle><circle cx="15" cy="15" r="9" fill="none" stroke="#000000" stroke-opacity="0.28" stroke-width="2"></circle><circle cx="15" cy="15" r="3.5" fill="#000000" fill-opacity="0.28"></circle></svg>
 DraughtBet
 </a>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 26px; font-size: 15px">
-<a href="#how" style="color: #8FA3B7; padding: 10px 0">How it works</a>
-<a href="#rules" style="color: #8FA3B7; padding: 10px 0">Rules</a>
-<a href="#tiers" style="color: #8FA3B7; padding: 10px 0">Tiers</a>
-<a href="#fair" style="color: #8FA3B7; padding: 10px 0">Fair play</a>
-<a href="#faq" style="color: #8FA3B7; padding: 10px 0">FAQ</a>
-<a class="btn" href="#join" style="background: #18C986; color: #000000; font-weight: 600; padding: 11px 20px; border-radius: 10px">Create account</a>
+<button type="button" class="nav-toggle" onClick="{{toggleMenu}}" aria-expanded="{{menuExpanded}}" aria-controls="mobile-nav-menu" aria-label="Toggle navigation menu" style="display: none; background: transparent; border: 1px solid #274056; border-radius: 8px; padding: 7px 9px; color: #F5F7FA; cursor: pointer">
+<sc-if value="{{menuClosed}}" hint-placeholder-val="{{ true }}">
+<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+</sc-if>
+<sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+</sc-if>
+</button>
+<div id="mobile-nav-menu" class="{{navRightClass}}" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 26px; font-size: 15px">
+<div class="nav-links-group" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 26px">
+<a href="#how" onClick="{{closeMenu}}" style="color: #8FA3B7; padding: 10px 0">How it works</a>
+<a href="#rules" onClick="{{closeMenu}}" style="color: #8FA3B7; padding: 10px 0">Rules</a>
+<a href="#tiers" onClick="{{closeMenu}}" style="color: #8FA3B7; padding: 10px 0">Tiers</a>
+<a href="#fair" onClick="{{closeMenu}}" style="color: #8FA3B7; padding: 10px 0">Fair play</a>
+<a href="#faq" onClick="{{closeMenu}}" style="color: #8FA3B7; padding: 10px 0">FAQ</a>
+</div>
+<a class="btn nav-cta" href="#join" onClick="{{closeMenu}}" style="background: #18C986; color: #000000; font-weight: 600; padding: 11px 20px; border-radius: 10px">Create account</a>
 </div>
 </div>
 <div style="height: 2px; background: #132638"><div id="scroll-bar" style="height: 2px; background: #18C986; transform: scaleX(0)"></div></div>
 </div>
 
 <!-- HERO -->
-<div id="top" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 80px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 48px 40px; scroll-margin-top: 72px">
-<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
-<h1 class="load d1" style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 800; font-size: clamp(42px, 6.4vw, 80px); line-height: 0.98; letter-spacing: -0.03em; text-wrap: balance">Draughts with a <span style="color: #F5C451">stake</span> on the board.</h1>
-<p class="load d2" style="margin: 0; font-size: 19px; line-height: 1.55; color: #8FA3B7; max-width: 520px">Head-to-head matches against real players. Lock in a wager, play it live, and the winner is paid when the match ends.</p>
-<div class="load d3" style="display: flex; flex-wrap: wrap; gap: 14px">
+<div id="top" class="sec-anchor sec-hero" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 80px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 48px 40px; scroll-margin-top: 72px">
+<div class="hero-copy" style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<h1 class="load d1 hero-title" style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 800; font-size: clamp(42px, 6.4vw, 80px); line-height: 0.98; letter-spacing: -0.03em; text-wrap: balance">Draughts with a <span style="color: #F5C451">stake</span> on the board.</h1>
+<p class="load d2 hero-sub" style="margin: 0; font-size: 19px; line-height: 1.55; color: #8FA3B7; max-width: 520px">Head-to-head matches against real players. Lock in a wager, play it live, and the winner is paid when the match ends.</p>
+<div class="load d3 hero-btns" style="display: flex; flex-wrap: wrap; gap: 14px">
 <a class="btn" href="#join" style="background: #18C986; color: #000000; font-weight: 600; font-size: 16px; padding: 16px 28px; border-radius: 12px; box-shadow: 0 10px 32px rgba(24,201,134,0.22)">Create account</a>
 <a class="btn" href="#how" style="color: #F5F7FA; font-weight: 600; font-size: 16px; padding: 15px 27px; border-radius: 12px; border: 1px solid #274056">See how it works</a>
 </div>
 <p class="load d4" style="margin: 0; font-size: 13px; line-height: 1.5; color: #8FA3B7">18+ only. Real money is involved, so play within your limits.</p>
 </div>
 
-<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; align-items: center; position: relative">
-<div style="position: absolute; inset: -30px; background: radial-gradient(closest-side, rgba(24,201,134,0.13), rgba(24,201,134,0)); pointer-events: none"></div>
+<div class="hero-vis" style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; align-items: center; position: relative">
+<div class="hero-glow" style="position: absolute; inset: -30px; background: radial-gradient(closest-side, rgba(24,201,134,0.13), rgba(24,201,134,0)); pointer-events: none"></div>
 
 <sc-if value="{{hasGL}}" hint-placeholder-val="{{ true }}">
-<div style="position: relative; width: min(100%, 600px); aspect-ratio: 1 / 0.92">
+<div class="hero-board-box" style="position: relative; width: min(100%, 600px); aspect-ratio: 1 / 0.92">
 <canvas id="hero-canvas" ref="{{heroRef}}" role="img" aria-label="A 3D draughts board playing out a match, with pieces jumping and gold chips drifting around it." style="display: block; width: 100%; height: 100%"></canvas>
 </div>
 </sc-if>
 
 <sc-if value="{{noGL}}" hint-placeholder-val="{{ false }}">
-<div role="img" aria-label="A draughts board in the middle of a game." style="position: relative; width: min(100%, 520px); aspect-ratio: 1 / 1; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); border-radius: 14px; overflow: hidden; border: 1px solid #274056; box-shadow: 0 28px 64px rgba(0,0,0,0.65)">
+<div class="hero-board-box" role="img" aria-label="A draughts board in the middle of a game." style="position: relative; width: min(100%, 520px); aspect-ratio: 1 / 1; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); border-radius: 14px; overflow: hidden; border: 1px solid #274056; box-shadow: 0 28px 64px rgba(0,0,0,0.65)">
 <sc-for list="{{cells}}" as="cell" hint-placeholder-count="64">
 <div style="background: {{cell.bg}}; display: flex; align-items: center; justify-content: center; aspect-ratio: 1 / 1; min-width: 0">
 <sc-if value="{{cell.light}}" hint-placeholder-val="{{ false }}">
@@ -123,18 +215,18 @@ DraughtBet
 </div>
 </sc-if>
 
-<div style="position: relative; width: min(100%, 440px); box-sizing: border-box; margin-top: -22px; background: #0C1B2A; border: 1px solid #274056; border-radius: 16px; padding: 16px 20px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 18px 40px rgba(0,0,0,0.5)">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<div class="match-card" style="position: relative; width: min(100%, 440px); box-sizing: border-box; margin-top: -22px; background: #0C1B2A; border: 1px solid #274056; border-radius: 16px; padding: 16px 20px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 18px 40px rgba(0,0,0,0.5)">
+<div class="match-row" style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
 <span style="font-family: 'JetBrains Mono', monospace; font-weight: 500; font-size: 11px; letter-spacing: 0.12em; color: #8FA3B7">EXAMPLE MATCH</span>
 <span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 11px; letter-spacing: 0.08em; color: #4C8DFF; border: 1px solid #4C8DFF; border-radius: 999px; padding: 3px 10px">MASTER</span>
 </div>
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; font-weight: 600; font-size: 15px">
+<div class="match-row" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; font-weight: 600; font-size: 15px">
 <span style="display: flex; align-items: center; gap: 8px"><span class="ring-live" style="width: 12px; height: 12px; border-radius: 50%; background: #18C986"></span>ade_k</span>
 <span style="color: #8FA3B7; font-size: 13px; font-weight: 500">vs</span>
 <span style="display: flex; align-items: center; gap: 8px">chi_dr<span style="width: 12px; height: 12px; border-radius: 50%; background: #22262A; border: 1px solid #53677A"></span></span>
 </div>
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid #274056; padding-top: 14px">
-<span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 18px; color: #F5C451">₦5,000 each</span>
+<div class="match-row" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid #274056; padding-top: 14px">
+<span class="match-stake" style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 18px; color: #F5C451">₦5,000 each</span>
 <span style="display: flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-weight: 500; font-size: 14px; color: #F4F2ED">
 <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true" style="transform: rotate(-90deg)"><circle cx="17" cy="17" r="14" fill="none" stroke="#274056" stroke-width="3"></circle><circle id="match-ring" ref="{{ringRef}}" cx="17" cy="17" r="14" fill="none" stroke="#F5C451" stroke-width="3" stroke-linecap="round" stroke-dasharray="87.96" stroke-dashoffset="0"></circle></svg>
 <span id="match-timer" ref="{{timerRef}}">00:30</span>
@@ -147,7 +239,7 @@ DraughtBet
 <!-- MARQUEE -->
 <div style="border-top: 1px solid #274056; border-bottom: 1px solid #274056; background: #0C1B2A; overflow: hidden">
 <div class="marq" style="display: flex; width: max-content">
-<div style="display: flex; align-items: center; gap: 36px; padding: 18px 18px; flex: none; font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 13px; letter-spacing: 0.14em; color: #8FA3B7; white-space: nowrap">
+<div class="marq-strip" style="display: flex; align-items: center; gap: 36px; padding: 18px 18px; flex: none; font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 13px; letter-spacing: 0.14em; color: #8FA3B7; white-space: nowrap">
 <span>LIVE MATCHES</span><span style="width: 6px; height: 6px; border-radius: 50%; background: #18C986"></span>
 <span>STAKES HELD</span><span style="width: 6px; height: 6px; border-radius: 50%; background: #F5C451"></span>
 <span>TURN TIMERS</span><span style="width: 6px; height: 6px; border-radius: 50%; background: #18C986"></span>
@@ -155,7 +247,7 @@ DraughtBet
 <span>THREE TIERS</span><span style="width: 6px; height: 6px; border-radius: 50%; background: #18C986"></span>
 <span>18+ ONLY</span><span style="width: 6px; height: 6px; border-radius: 50%; background: #F5C451"></span>
 </div>
-<div style="display: flex; align-items: center; gap: 36px; padding: 18px 18px; flex: none; font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 13px; letter-spacing: 0.14em; color: #8FA3B7; white-space: nowrap" aria-hidden="true">
+<div class="marq-strip" style="display: flex; align-items: center; gap: 36px; padding: 18px 18px; flex: none; font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 13px; letter-spacing: 0.14em; color: #8FA3B7; white-space: nowrap" aria-hidden="true">
 <span>LIVE MATCHES</span><span style="width: 6px; height: 6px; border-radius: 50%; background: #18C986"></span>
 <span>STAKES HELD</span><span style="width: 6px; height: 6px; border-radius: 50%; background: #F5C451"></span>
 <span>TURN TIMERS</span><span style="width: 6px; height: 6px; border-radius: 50%; background: #18C986"></span>
@@ -167,40 +259,40 @@ DraughtBet
 </div>
 
 <!-- HOW IT WORKS: pinned scroll story -->
-<div id="how" style="position: relative; height: 480vh">
-<div style="position: sticky; top: 0; height: 100vh; overflow: hidden; background: radial-gradient(ellipse at 50% 38%, #0C1B2A 0%, #000000 72%)">
+<div id="how" class="story-sec" style="position: relative; height: 480vh">
+<div class="story-sticky" style="position: sticky; top: 0; height: 100vh; overflow: hidden; background: radial-gradient(ellipse at 50% 38%, #0C1B2A 0%, #000000 72%)">
 <canvas id="story-canvas" ref="{{storyRef}}" role="img" aria-label="A 3D scene that follows a match from wallet to payout as you scroll: gold chips fall into a wallet, stakes lock in a vault, pieces play out a match, and the winnings return to the wallet." style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></canvas>
 <div style="position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to bottom, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0) 24%, rgba(0,0,0,0) 58%, rgba(0,0,0,0.8) 100%)"></div>
-<div style="position: absolute; inset: 0; max-width: 1200px; margin: 0 auto; padding: 92px 24px 28px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; pointer-events: none">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 16px 32px">
+<div class="story-overlay" style="position: absolute; inset: 0; max-width: 1200px; margin: 0 auto; padding: 92px 24px 28px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; pointer-events: none">
+<div class="story-top" style="display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 16px 32px">
 <div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">
 <span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 12px; letter-spacing: 0.14em; color: #26E6A4">HOW IT WORKS</span>
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: clamp(24px, 3.4vw, 40px); line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance">From wallet to winner in four steps.</h2>
 </div>
-<div style="box-sizing: border-box; background: rgba(12,27,42,0.88); border: 1px solid #274056; border-radius: 14px; padding: 14px 18px; display: flex; flex-direction: column; gap: 10px; min-width: 210px; font-family: 'JetBrains Mono', monospace">
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 20px"><span style="font-weight: 500; font-size: 11px; letter-spacing: 0.1em; color: #8FA3B7">WALLET</span><span id="hud-wallet" style="font-weight: 600; font-size: 20px; color: #F5C451">₦0</span></div>
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 20px"><span style="font-weight: 500; font-size: 11px; letter-spacing: 0.1em; color: #8FA3B7">IN THE POOL</span><span id="hud-pool" style="font-weight: 600; font-size: 20px; color: #F4F2ED">₦0</span></div>
-<span style="font-weight: 500; font-size: 10px; letter-spacing: 0.04em; color: #8FA3B7">Example only. 1 chip = ₦1,000.</span>
+<div class="story-hud" style="box-sizing: border-box; background: rgba(12,27,42,0.88); border: 1px solid #274056; border-radius: 14px; padding: 14px 18px; display: flex; flex-direction: column; gap: 10px; min-width: 210px; font-family: 'JetBrains Mono', monospace">
+<div class="hud-row" style="display: flex; justify-content: space-between; align-items: baseline; gap: 20px"><span style="font-weight: 500; font-size: 11px; letter-spacing: 0.1em; color: #8FA3B7">WALLET</span><span id="hud-wallet" class="hud-amt" style="font-weight: 600; font-size: 20px; color: #F5C451">₦0</span></div>
+<div class="hud-row" style="display: flex; justify-content: space-between; align-items: baseline; gap: 20px"><span style="font-weight: 500; font-size: 11px; letter-spacing: 0.1em; color: #8FA3B7">IN THE POOL</span><span id="hud-pool" class="hud-amt" style="font-weight: 600; font-size: 20px; color: #F4F2ED">₦0</span></div>
+<span class="hud-note" style="font-weight: 500; font-size: 10px; letter-spacing: 0.04em; color: #8FA3B7">Example only. 1 chip = ₦1,000.</span>
 </div>
 </div>
-<div style="display: flex; flex-direction: column; gap: 18px; max-width: 540px">
-<div style="position: relative; height: 200px">
-<div id="cap-0" style="position: absolute; left: 0; right: 0; bottom: 0; box-sizing: border-box; background: rgba(0,0,0,0.62); border: 1px solid #274056; border-radius: 16px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<div class="story-bottom" style="display: flex; flex-direction: column; gap: 18px; max-width: 540px">
+<div class="story-caps" style="position: relative; height: 200px">
+<div id="cap-0" class="story-cap" style="position: absolute; left: 0; right: 0; bottom: 0; box-sizing: border-box; background: rgba(0,0,0,0.62); border: 1px solid #274056; border-radius: 16px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 12px; letter-spacing: 0.12em; color: #26E6A4">STEP 1 OF 4</span>
 <h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: clamp(24px, 3vw, 34px); letter-spacing: -0.015em">Fund your wallet</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #8FA3B7">Add money to your wallet. Your balance is shown in gold before every match, so you always know what you are playing with.</p>
 </div>
-<div id="cap-1" style="position: absolute; left: 0; right: 0; bottom: 0; box-sizing: border-box; opacity: 0; background: rgba(0,0,0,0.62); border: 1px solid #274056; border-radius: 16px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<div id="cap-1" class="story-cap" style="position: absolute; left: 0; right: 0; bottom: 0; box-sizing: border-box; opacity: 0; background: rgba(0,0,0,0.62); border: 1px solid #274056; border-radius: 16px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 12px; letter-spacing: 0.12em; color: #26E6A4">STEP 2 OF 4</span>
 <h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: clamp(24px, 3vw, 34px); letter-spacing: -0.015em">Pick a tier and lock the stake</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #8FA3B7">Choose Amateur, Master or Pro. Both players put in the same amount, and it stays locked until the match ends.</p>
 </div>
-<div id="cap-2" style="position: absolute; left: 0; right: 0; bottom: 0; box-sizing: border-box; opacity: 0; background: rgba(0,0,0,0.62); border: 1px solid #274056; border-radius: 16px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<div id="cap-2" class="story-cap" style="position: absolute; left: 0; right: 0; bottom: 0; box-sizing: border-box; opacity: 0; background: rgba(0,0,0,0.62); border: 1px solid #274056; border-radius: 16px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 12px; letter-spacing: 0.12em; color: #26E6A4">STEP 3 OF 4</span>
 <h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: clamp(24px, 3vw, 34px); letter-spacing: -0.015em">Play it live</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #8FA3B7">A real-time board against a real person. Legal moves light up, and every turn runs on a timer.</p>
 </div>
-<div id="cap-3" style="position: absolute; left: 0; right: 0; bottom: 0; box-sizing: border-box; opacity: 0; background: rgba(0,0,0,0.62); border: 1px solid #18C986; border-radius: 16px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<div id="cap-3" class="story-cap" style="position: absolute; left: 0; right: 0; bottom: 0; box-sizing: border-box; opacity: 0; background: rgba(0,0,0,0.62); border: 1px solid #18C986; border-radius: 16px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 12px; letter-spacing: 0.12em; color: #F5C451">STEP 4 OF 4</span>
 <h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: clamp(24px, 3vw, 34px); letter-spacing: -0.015em">Get paid</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #8FA3B7">The match settles automatically and the winner's wallet is credited. Withdraw to your account when you are ready.</p>
@@ -214,54 +306,54 @@ DraughtBet
 </div>
 </div>
 </div>
-<div id="hint" style="position: absolute; right: 24px; bottom: 28px; display: flex; align-items: center; gap: 10px; pointer-events: none; font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 12px; letter-spacing: 0.14em; color: #F4F2ED"><span class="ring-live" style="width: 10px; height: 10px; border-radius: 50%; background: #18C986"></span>SCROLL</div>
+<div id="hint" class="story-hint" style="position: absolute; right: 24px; bottom: 28px; display: flex; align-items: center; gap: 10px; pointer-events: none; font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 12px; letter-spacing: 0.14em; color: #F4F2ED"><span class="ring-live" style="width: 10px; height: 10px; border-radius: 50%; background: #18C986"></span>SCROLL</div>
 </div>
 </div>
 
 <!-- MOMENTS GALLERY -->
-<div id="moments" style="max-width: 1200px; margin: 0 auto; padding: 104px 24px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px; scroll-margin-top: 72px">
+<div id="moments" class="sec-anchor sec-pad" style="max-width: 1200px; margin: 0 auto; padding: 104px 24px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px; scroll-margin-top: 72px">
 <div class="rv" style="display: flex; flex-direction: column; gap: 16px; max-width: 680px">
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: clamp(30px, 4.4vw, 52px); line-height: 1.04; letter-spacing: -0.025em; text-wrap: balance">Every match has a moment.</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #8FA3B7">The stake, the jump, the crown and the payout.</p>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
-<div class="rv" style="flex: 1 1 240px; min-width: 0; margin-top: 0px">
-<div style="position: relative; width: 100%; aspect-ratio: 896 / 1050; border-radius: 18px; overflow: hidden; border: 1px solid #274056; background: #0C1B2A">
+<div class="moments-grid" style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<div class="rv moment-card" style="flex: 1 1 240px; min-width: 0; margin-top: 0px">
+<div class="moment-box" style="position: relative; width: 100%; aspect-ratio: 896 / 1050; border-radius: 18px; overflow: hidden; border: 1px solid #274056; background: #0C1B2A">
 <img data-par="26" data-scale="1.16" src="./assets/d7766f4c5a23bd42003126e1ef865c52.jpg" alt="Two pieces on a stone board, with both stakes locked in before the first move." style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.16)">
 <div style="position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to bottom, rgba(0,0,0,0) 55%, rgba(0,0,0,0.85) 100%)"></div>
-<div style="position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-direction: column; gap: 6px">
+<div class="moment-caption" style="position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-direction: column; gap: 6px">
 <span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 11px; letter-spacing: 0.14em; color: #26E6A4">STAKE</span>
-<span style="font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.15; letter-spacing: -0.01em">Two players. One stake.</span>
+<span class="moment-title" style="font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.15; letter-spacing: -0.01em">Two players. One stake.</span>
 </div>
 </div>
 </div>
-<div class="rv" style="flex: 1 1 240px; min-width: 0; margin-top: 56px">
-<div style="position: relative; width: 100%; aspect-ratio: 896 / 1050; border-radius: 18px; overflow: hidden; border: 1px solid #274056; background: #0C1B2A">
+<div class="rv moment-card" style="flex: 1 1 240px; min-width: 0; margin-top: 56px">
+<div class="moment-box" style="position: relative; width: 100%; aspect-ratio: 896 / 1050; border-radius: 18px; overflow: hidden; border: 1px solid #274056; background: #0C1B2A">
 <img data-par="26" data-scale="1.16" src="./assets/8284210ed8a28f4071ce1592fa135855.jpg" alt="Jump an opponent's piece and the board lights up." style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.16)">
 <div style="position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to bottom, rgba(0,0,0,0) 55%, rgba(0,0,0,0.85) 100%)"></div>
-<div style="position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-direction: column; gap: 6px">
+<div class="moment-caption" style="position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-direction: column; gap: 6px">
 <span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 11px; letter-spacing: 0.14em; color: #26E6A4">CAPTURE</span>
-<span style="font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.15; letter-spacing: -0.01em">Take the jump.</span>
+<span class="moment-title" style="font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.15; letter-spacing: -0.01em">Take the jump.</span>
 </div>
 </div>
 </div>
-<div class="rv" style="flex: 1 1 240px; min-width: 0; margin-top: 16px">
-<div style="position: relative; width: 100%; aspect-ratio: 896 / 1050; border-radius: 18px; overflow: hidden; border: 1px solid #274056; background: #0C1B2A">
+<div class="rv moment-card" style="flex: 1 1 240px; min-width: 0; margin-top: 16px">
+<div class="moment-box" style="position: relative; width: 100%; aspect-ratio: 896 / 1050; border-radius: 18px; overflow: hidden; border: 1px solid #274056; background: #0C1B2A">
 <img data-par="26" data-scale="1.16" src="./assets/a3eec46fd8b87276e1195a2e02a0691b.jpg" alt="A crowned king moves in both directions." style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.16)">
 <div style="position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to bottom, rgba(0,0,0,0) 55%, rgba(0,0,0,0.85) 100%)"></div>
-<div style="position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-direction: column; gap: 6px">
+<div class="moment-caption" style="position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-direction: column; gap: 6px">
 <span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 11px; letter-spacing: 0.14em; color: #26E6A4">CROWN</span>
-<span style="font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.15; letter-spacing: -0.01em">Reach the far row.</span>
+<span class="moment-title" style="font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.15; letter-spacing: -0.01em">Reach the far row.</span>
 </div>
 </div>
 </div>
-<div class="rv" style="flex: 1 1 240px; min-width: 0; margin-top: 72px">
-<div style="position: relative; width: 100%; aspect-ratio: 896 / 1050; border-radius: 18px; overflow: hidden; border: 1px solid #274056; background: #0C1B2A">
+<div class="rv moment-card" style="flex: 1 1 240px; min-width: 0; margin-top: 72px">
+<div class="moment-box" style="position: relative; width: 100%; aspect-ratio: 896 / 1050; border-radius: 18px; overflow: hidden; border: 1px solid #274056; background: #0C1B2A">
 <img data-par="26" data-scale="1.16" src="./assets/5822ad188a698755ae3b0994240eccc8.jpg" alt="The match settles and the winner is paid." style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.16)">
 <div style="position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to bottom, rgba(0,0,0,0) 55%, rgba(0,0,0,0.85) 100%)"></div>
-<div style="position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-direction: column; gap: 6px">
+<div class="moment-caption" style="position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-direction: column; gap: 6px">
 <span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 11px; letter-spacing: 0.14em; color: #26E6A4">PAYOUT</span>
-<span style="font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.15; letter-spacing: -0.01em">Winnings land in your wallet.</span>
+<span class="moment-title" style="font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.15; letter-spacing: -0.01em">Winnings land in your wallet.</span>
 </div>
 </div>
 </div>
@@ -269,24 +361,24 @@ DraughtBet
 </div>
 
 <!-- RULES AT A GLANCE -->
-<div id="rules" style="background: #0C1B2A; border-top: 1px solid #274056; border-bottom: 1px solid #274056; scroll-margin-top: 72px">
-<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px">
+<div id="rules" class="sec-anchor" style="background: #0C1B2A; border-top: 1px solid #274056; border-bottom: 1px solid #274056; scroll-margin-top: 72px">
+<div class="sec-pad" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px">
 <div class="rv" style="display: flex; flex-direction: column; gap: 16px; max-width: 640px">
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: clamp(30px, 4.4vw, 52px); line-height: 1.04; letter-spacing: -0.025em; text-wrap: balance">New to draughts? Three moves cover it.</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #8FA3B7">Watch each one play out on the board.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px">
-<div class="rv" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #000000; border: 1px solid #274056; border-radius: 16px; padding: 28px 24px; display: flex; flex-direction: column; align-items: flex-start; gap: 20px">
+<div class="rv rule-card" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #000000; border: 1px solid #274056; border-radius: 16px; padding: 28px 24px; display: flex; flex-direction: column; align-items: flex-start; gap: 20px">
 <div class="mini" role="img" aria-label="A piece steps diagonally forward onto an empty dark square."><div class="mp mpl a1"></div></div>
 <h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: 22px">Step</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #8FA3B7">Pieces move one square diagonally forward onto an empty dark square.</p>
 </div>
-<div class="rv" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #000000; border: 1px solid #274056; border-radius: 16px; padding: 28px 24px; display: flex; flex-direction: column; align-items: flex-start; gap: 20px">
+<div class="rv rule-card" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #000000; border: 1px solid #274056; border-radius: 16px; padding: 28px 24px; display: flex; flex-direction: column; align-items: flex-start; gap: 20px">
 <div class="mini" role="img" aria-label="A piece jumps over an opponent's piece and captures it."><div class="mp mpd" style="left: 46px; top: 86px"><div class="a2x" style="width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle at 34% 30%, #3B4248, #22262A 60%, #15181B)"></div></div><div class="mp mpl a2"></div></div>
 <h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: 22px">Capture</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #8FA3B7">Jump over an opponent's piece into the empty square behind it, and it leaves the board.</p>
 </div>
-<div class="rv" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #000000; border: 1px solid #274056; border-radius: 16px; padding: 28px 24px; display: flex; flex-direction: column; align-items: flex-start; gap: 20px">
+<div class="rv rule-card" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #000000; border: 1px solid #274056; border-radius: 16px; padding: 28px 24px; display: flex; flex-direction: column; align-items: flex-start; gap: 20px">
 <div class="mini" role="img" aria-label="A piece reaches the far row and is crowned a king."><div class="mp mpl a3"></div><div class="mp a3c" style="left: 46px; top: 6px; box-sizing: border-box; border: 3px solid #F5C451; background: rgba(245,196,81,0.18)"></div></div>
 <h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: 22px">Crown</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #8FA3B7">Reach the far row and your piece becomes a king, free to move in both directions.</p>
@@ -296,23 +388,23 @@ DraughtBet
 </div>
 
 <!-- TIERS -->
-<div id="tiers" style="max-width: 1200px; margin: 0 auto; padding: 104px 24px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px; scroll-margin-top: 72px">
+<div id="tiers" class="sec-anchor sec-pad" style="max-width: 1200px; margin: 0 auto; padding: 104px 24px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px; scroll-margin-top: 72px">
 <div class="rv" style="display: flex; flex-direction: column; gap: 16px; max-width: 640px">
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: clamp(30px, 4.4vw, 52px); line-height: 1.04; letter-spacing: -0.025em; text-wrap: balance">Find a table that fits your game.</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #8FA3B7">Three tiers keep you matched against players at a similar level.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px">
-<div class="rv lift" style="flex: 1 1 280px; min-width: 0; box-sizing: border-box; background: #0C1B2A; border: 1px solid #274056; border-radius: 16px; padding: 28px 24px; display: flex; flex-direction: column; gap: 16px">
+<div class="rv lift tier-card" style="flex: 1 1 280px; min-width: 0; box-sizing: border-box; background: #0C1B2A; border: 1px solid #274056; border-radius: 16px; padding: 28px 24px; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; align-items: center; gap: 12px"><span style="width: 18px; height: 18px; border-radius: 50%; background: #8B93A1"></span><h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: 26px">Amateur</h3></div>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #8FA3B7">The casual lobby. Relaxed games and lower stakes, ideal while you learn how matches and timers feel.</p>
 <span style="font-family: 'JetBrains Mono', monospace; font-weight: 500; font-size: 13px; color: #F5C451; border-top: 1px solid #274056; padding-top: 16px">Stakes: [SET MIN–MAX]</span>
 </div>
-<div class="rv lift" style="flex: 1 1 280px; min-width: 0; box-sizing: border-box; background: #0C1B2A; border: 1px solid #4C8DFF; border-radius: 16px; padding: 28px 24px; display: flex; flex-direction: column; gap: 16px">
+<div class="rv lift tier-card" style="flex: 1 1 280px; min-width: 0; box-sizing: border-box; background: #0C1B2A; border: 1px solid #4C8DFF; border-radius: 16px; padding: 28px 24px; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; align-items: center; gap: 12px"><span style="width: 18px; height: 18px; border-radius: 50%; background: #4C8DFF"></span><h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: 26px">Master</h3></div>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #8FA3B7">Ranked play. Tougher opponents, higher stakes, and every result counts toward your standing.</p>
 <span style="font-family: 'JetBrains Mono', monospace; font-weight: 500; font-size: 13px; color: #F5C451; border-top: 1px solid #274056; padding-top: 16px">Stakes: [SET MIN–MAX]</span>
 </div>
-<div class="rv lift" style="flex: 1 1 280px; min-width: 0; box-sizing: border-box; background: #0C1B2A; border: 1px solid #B8862E; border-radius: 16px; padding: 28px 24px; display: flex; flex-direction: column; gap: 16px">
+<div class="rv lift tier-card" style="flex: 1 1 280px; min-width: 0; box-sizing: border-box; background: #0C1B2A; border: 1px solid #B8862E; border-radius: 16px; padding: 28px 24px; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; align-items: center; gap: 12px"><span style="width: 18px; height: 18px; border-radius: 50%; background: #E7B24A"></span><h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: 26px">Pro</h3></div>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #8FA3B7">Professional tournaments and the top of the leaderboard, for players who want the strongest competition.</p>
 <span style="font-family: 'JetBrains Mono', monospace; font-weight: 500; font-size: 13px; color: #F5C451; border-top: 1px solid #274056; padding-top: 16px">Stakes: [SET MIN–MAX]</span>
@@ -322,8 +414,8 @@ DraughtBet
 
 <!-- STAKE EXPLORER -->
 <div style="background: #0C1B2A; border-top: 1px solid #274056; border-bottom: 1px solid #274056">
-<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 48px 64px">
-<div class="rv rv-l" style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div class="sec-pad" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 48px 64px">
+<div class="rv rv-l stake-left" style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: clamp(30px, 4.4vw, 52px); line-height: 1.04; letter-spacing: -0.025em; text-wrap: balance">See what is on the table before you sit down.</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #8FA3B7">Both players put in the same amount. Drag to try a stake.</p>
 <div style="display: flex; flex-direction: column; gap: 12px">
@@ -332,23 +424,23 @@ DraughtBet
 <div style="display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-weight: 500; font-size: 12px; color: #8FA3B7"><span>₦500</span><span>₦50,000</span></div>
 </div>
 </div>
-<div class="rv rv-r" style="flex: 1 1 380px; min-width: 0; box-sizing: border-box; background: #000000; border: 1px solid #274056; border-radius: 20px; padding: 32px 28px; display: flex; flex-direction: column; gap: 24px">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: center; gap: 24px 40px; min-height: 160px">
-<div style="position: relative; width: 120px; height: 150px">
+<div class="rv rv-r stake-right" style="flex: 1 1 380px; min-width: 0; box-sizing: border-box; background: #000000; border: 1px solid #274056; border-radius: 20px; padding: 32px 28px; display: flex; flex-direction: column; gap: 24px">
+<div class="coin-row" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: center; gap: 24px 40px; min-height: 160px">
+<div class="coin-stack" style="position: relative; width: 120px; height: 150px">
 <sc-for list="{{coins}}" as="coin" hint-placeholder-count="2">
-<div style="position: absolute; left: 0; width: 120px; height: 26px; bottom: {{coin.bottom}}; border-radius: 50%; box-sizing: border-box; background: linear-gradient(#F5C451, #E7B24A); border: 1px solid #B8862E; box-shadow: 0 3px 0 #3A2E17; animation: drop 0.4s ease both; animation-delay: {{coin.delay}}"></div>
+<div class="coin-disc" style="position: absolute; left: 0; width: 120px; height: 26px; bottom: {{coin.bottom}}; border-radius: 50%; box-sizing: border-box; background: linear-gradient(#F5C451, #E7B24A); border: 1px solid #B8862E; box-shadow: 0 3px 0 #3A2E17; animation: drop 0.4s ease both; animation-delay: {{coin.delay}}"></div>
 </sc-for>
 </div>
-<div style="position: relative; width: 120px; height: 150px">
+<div class="coin-stack" style="position: relative; width: 120px; height: 150px">
 <sc-for list="{{coins}}" as="coin" hint-placeholder-count="2">
-<div style="position: absolute; left: 0; width: 120px; height: 26px; bottom: {{coin.bottom}}; border-radius: 50%; box-sizing: border-box; background: linear-gradient(#F5C451, #E7B24A); border: 1px solid #B8862E; box-shadow: 0 3px 0 #3A2E17; animation: drop 0.4s ease both; animation-delay: {{coin.delay}}"></div>
+<div class="coin-disc" style="position: absolute; left: 0; width: 120px; height: 26px; bottom: {{coin.bottom}}; border-radius: 50%; box-sizing: border-box; background: linear-gradient(#F5C451, #E7B24A); border: 1px solid #B8862E; box-shadow: 0 3px 0 #3A2E17; animation: drop 0.4s ease both; animation-delay: {{coin.delay}}"></div>
 </sc-for>
 </div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #274056; padding-top: 20px; font-family: 'JetBrains Mono', monospace">
-<div style="display: flex; justify-content: space-between; gap: 16px; font-weight: 500; font-size: 14px"><span style="color: #8FA3B7">Your stake</span><span style="color: #F4F2ED">{{stakeText}}</span></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; font-weight: 500; font-size: 14px"><span style="color: #8FA3B7">Opponent's stake</span><span style="color: #F4F2ED">{{stakeText}}</span></div>
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px"><span style="color: #8FA3B7; font-weight: 500; font-size: 14px">On the table</span><span style="color: #F5C451; font-weight: 600; font-size: 32px">{{poolText}}</span></div>
+<div class="stake-summary-row" style="display: flex; justify-content: space-between; gap: 16px; font-weight: 500; font-size: 14px"><span style="color: #8FA3B7">Your stake</span><span style="color: #F4F2ED">{{stakeText}}</span></div>
+<div class="stake-summary-row" style="display: flex; justify-content: space-between; gap: 16px; font-weight: 500; font-size: 14px"><span style="color: #8FA3B7">Opponent's stake</span><span style="color: #F4F2ED">{{stakeText}}</span></div>
+<div class="stake-summary-row" style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px"><span style="color: #8FA3B7; font-weight: 500; font-size: 14px">On the table</span><span class="pool-total" style="color: #F5C451; font-weight: 600; font-size: 32px">{{poolText}}</span></div>
 <span style="font-weight: 500; font-size: 12px; line-height: 1.5; color: #8FA3B7">Platform fee: [SET FEE], taken from the pool when the match settles.</span>
 </div>
 </div>
@@ -356,59 +448,59 @@ DraughtBet
 </div>
 
 <!-- FAIR PLAY -->
-<div id="fair" style="max-width: 1200px; margin: 0 auto; padding: 104px 24px 96px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px 64px; align-items: flex-start; scroll-margin-top: 72px">
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 36px">
+<div id="fair" class="sec-anchor sec-pad" style="max-width: 1200px; margin: 0 auto; padding: 104px 24px 96px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px 64px; align-items: flex-start; scroll-margin-top: 72px">
+<div class="fair-list" style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 36px">
 <h2 class="rv" style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: clamp(30px, 4.4vw, 52px); line-height: 1.04; letter-spacing: -0.025em; text-wrap: balance">Money is on the line, so every move is checked.</h2>
 <div style="display: flex; flex-direction: column">
-<div class="rv" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 0; border-top: 1px solid #274056">
+<div class="rv fair-item" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 0; border-top: 1px solid #274056">
 <h3 style="margin: 0; font-size: 17px; font-weight: 600">The server decides what is legal</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #8FA3B7">Moves are validated on our side, not on your phone. An illegal move is rejected and flagged.</p>
 </div>
-<div class="rv" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 0; border-top: 1px solid #274056">
+<div class="rv fair-item" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 0; border-top: 1px solid #274056">
 <h3 style="margin: 0; font-size: 17px; font-weight: 600">Turn timers keep matches moving</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #8FA3B7">A countdown shows on every turn. Run out of time and the match is forfeited, so nobody can stall for free.</p>
 </div>
-<div class="rv" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 0; border-top: 1px solid #274056">
+<div class="rv fair-item" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 0; border-top: 1px solid #274056">
 <h3 style="margin: 0; font-size: 17px; font-weight: 600">Each match pays out once</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #8FA3B7">Settlement is built so a result can never be paid twice, even if a connection drops at the wrong moment.</p>
 </div>
-<div class="rv" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 0; border-top: 1px solid #274056; border-bottom: 1px solid #274056">
+<div class="rv fair-item" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 0; border-top: 1px solid #274056; border-bottom: 1px solid #274056">
 <h3 style="margin: 0; font-size: 17px; font-weight: 600">A record of every match</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #8FA3B7">Stakes, moves and results are logged, so a disputed game can be reviewed.</p>
 </div>
 </div>
 </div>
 
-<div style="flex: 1 1 380px; min-width: 0; box-sizing: border-box; background: #0C1B2A; border: 1px solid #274056; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 18px">
+<div class="fair-record" style="flex: 1 1 380px; min-width: 0; box-sizing: border-box; background: #0C1B2A; border: 1px solid #274056; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 18px">
 <span style="font-family: 'JetBrains Mono', monospace; font-weight: 500; font-size: 11px; letter-spacing: 0.12em; color: #8FA3B7">MATCH RECORD · EXAMPLE</span>
 <div style="overflow-x: auto">
-<div style="min-width: 300px; display: flex; flex-direction: column; gap: 12px; font-family: 'JetBrains Mono', monospace; font-weight: 500; font-size: 13px; line-height: 1.4; color: #F4F2ED">
-<div class="rv" style="display: flex; justify-content: space-between; gap: 16px"><span style="color: #8FA3B7">match</span><span>#DB-4F21</span></div>
-<div class="rv" style="display: flex; justify-content: space-between; gap: 16px"><span style="color: #8FA3B7">stakes locked</span><span style="color: #F5C451">₦5,000 + ₦5,000</span></div>
-<div class="rv" style="display: flex; justify-content: space-between; gap: 16px"><span style="color: #8FA3B7">move 31</span><span style="color: #18C986">valid</span></div>
-<div class="rv" style="display: flex; justify-content: space-between; gap: 16px"><span style="color: #8FA3B7">move 32</span><span style="color: #F55A67">illegal, rejected</span></div>
-<div class="rv" style="display: flex; justify-content: space-between; gap: 16px"><span style="color: #8FA3B7">result</span><span>emerald wins</span></div>
-<div class="rv" style="display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #274056; padding-top: 12px"><span style="color: #8FA3B7">payout</span><span style="color: #F5C451">pool less platform fee</span></div>
-<div class="rv" style="display: flex; justify-content: space-between; gap: 16px"><span style="color: #8FA3B7">status</span><span style="color: #18C986">settled once</span></div>
+<div class="fair-table" style="min-width: 300px; display: flex; flex-direction: column; gap: 12px; font-family: 'JetBrains Mono', monospace; font-weight: 500; font-size: 13px; line-height: 1.4; color: #F4F2ED">
+<div class="rv fair-row" style="display: flex; justify-content: space-between; gap: 16px"><span style="color: #8FA3B7">match</span><span>#DB-4F21</span></div>
+<div class="rv fair-row" style="display: flex; justify-content: space-between; gap: 16px"><span style="color: #8FA3B7">stakes locked</span><span style="color: #F5C451">₦5,000 + ₦5,000</span></div>
+<div class="rv fair-row" style="display: flex; justify-content: space-between; gap: 16px"><span style="color: #8FA3B7">move 31</span><span style="color: #18C986">valid</span></div>
+<div class="rv fair-row" style="display: flex; justify-content: space-between; gap: 16px"><span style="color: #8FA3B7">move 32</span><span style="color: #F55A67">illegal, rejected</span></div>
+<div class="rv fair-row" style="display: flex; justify-content: space-between; gap: 16px"><span style="color: #8FA3B7">result</span><span>emerald wins</span></div>
+<div class="rv fair-row" style="display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #274056; padding-top: 12px"><span style="color: #8FA3B7">payout</span><span style="color: #F5C451">pool less platform fee</span></div>
+<div class="rv fair-row" style="display: flex; justify-content: space-between; gap: 16px"><span style="color: #8FA3B7">status</span><span style="color: #18C986">settled once</span></div>
 </div>
 </div>
 </div>
 </div>
 
 <!-- FAQ -->
-<div id="faq" style="background: #0C1B2A; border-top: 1px solid #274056; border-bottom: 1px solid #274056; scroll-margin-top: 72px">
-<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-start">
-<h2 class="rv rv-l" style="flex: 1 1 280px; min-width: 0; margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: clamp(30px, 4.4vw, 52px); line-height: 1.04; letter-spacing: -0.025em; text-wrap: balance">Questions before you play.</h2>
-<div style="flex: 2 1 480px; min-width: 0; display: flex; flex-direction: column; border-top: 1px solid #274056">
+<div id="faq" class="sec-anchor" style="background: #0C1B2A; border-top: 1px solid #274056; border-bottom: 1px solid #274056; scroll-margin-top: 72px">
+<div class="sec-pad faq-wrap" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-start">
+<h2 class="rv rv-l faq-title" style="flex: 1 1 280px; min-width: 0; margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: clamp(30px, 4.4vw, 52px); line-height: 1.04; letter-spacing: -0.025em; text-wrap: balance">Questions before you play.</h2>
+<div class="faq-list" style="flex: 2 1 480px; min-width: 0; display: flex; flex-direction: column; border-top: 1px solid #274056">
 <sc-for list="{{faqItems}}" as="item" hint-placeholder-count="5">
 <div style="border-bottom: 1px solid #274056">
-<button type="button" onClick="{{item.toggle}}" aria-expanded="{{item.expanded}}" style="all: unset; box-sizing: border-box; width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; cursor: pointer; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 18px; line-height: 1.35; color: #F5F7FA">
+<button type="button" class="faq-btn" onClick="{{item.toggle}}" aria-expanded="{{item.expanded}}" style="all: unset; box-sizing: border-box; width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; cursor: pointer; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 18px; line-height: 1.35; color: #F5F7FA">
 <span>{{item.q}}</span>
 <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; transform: {{item.rot}}; transition: transform 0.3s ease"><path d="M5 8l5 5 5-5" fill="none" stroke="#18C986" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
 </button>
 <div style="display: grid; grid-template-rows: {{item.rows}}; transition: grid-template-rows 0.3s ease">
 <div style="min-height: 0; overflow: hidden">
-<p style="margin: 0; padding: 0 40px 22px 0; font-size: 16px; line-height: 1.6; color: #8FA3B7">{{item.a}}</p>
+<p class="faq-ans" style="margin: 0; padding: 0 40px 22px 0; font-size: 16px; line-height: 1.6; color: #8FA3B7">{{item.a}}</p>
 </div>
 </div>
 </div>
@@ -418,13 +510,13 @@ DraughtBet
 </div>
 
 <!-- RESPONSIBLE PLAY -->
-<div id="safe" style="max-width: 1200px; margin: 0 auto; padding: 104px 24px; box-sizing: border-box; scroll-margin-top: 72px">
-<div class="rv rv-s" style="box-sizing: border-box; background: #0C1B2A; border: 1px solid #274056; border-radius: 20px; padding: 48px 32px; display: flex; flex-wrap: wrap; gap: 32px 56px">
-<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div id="safe" class="sec-anchor sec-pad" style="max-width: 1200px; margin: 0 auto; padding: 104px 24px; box-sizing: border-box; scroll-margin-top: 72px">
+<div class="rv rv-s safe-card" style="box-sizing: border-box; background: #0C1B2A; border: 1px solid #274056; border-radius: 20px; padding: 48px 32px; display: flex; flex-wrap: wrap; gap: 32px 56px">
+<div class="safe-col" style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 700; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance">Play for the game first.</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #8FA3B7">DraughtBet uses real money and is for adults only. Stake only what you can afford to lose, and step away if a match stops being fun.</p>
 </div>
-<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 14px; font-size: 15px; line-height: 1.5">
+<div class="safe-col" style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 14px; font-size: 15px; line-height: 1.5">
 <div style="display: flex; gap: 12px; align-items: baseline"><span style="width: 8px; height: 8px; border-radius: 50%; background: #F5C451; flex: none"></span><span>Cooling-off reminders appear when you have been playing for a while.</span></div>
 <div style="display: flex; gap: 12px; align-items: baseline"><span style="width: 8px; height: 8px; border-radius: 50%; background: #F5C451; flex: none"></span><span>Your balance and stake are always visible before a match starts.</span></div>
 <div style="display: flex; gap: 12px; align-items: baseline"><span style="width: 8px; height: 8px; border-radius: 50%; background: #F5C451; flex: none"></span><span>If gambling is causing you harm, contact [LOCAL SUPPORT SERVICE].</span></div>
@@ -433,27 +525,27 @@ DraughtBet
 </div>
 
 <!-- FINAL CTA -->
-<div id="join" style="border-top: 1px solid #274056; background: #0C1B2A; scroll-margin-top: 72px">
-<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 40px 48px">
-<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 28px">
+<div id="join" class="sec-anchor" style="border-top: 1px solid #274056; background: #0C1B2A; scroll-margin-top: 72px">
+<div class="sec-pad" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 40px 48px">
+<div class="cta-left" style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 28px">
 <h2 class="rv" style="margin: 0; font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-weight: 800; font-size: clamp(44px, 7vw, 88px); line-height: 0.96; letter-spacing: -0.03em; text-wrap: balance">Your move.</h2>
 <p class="rv" style="margin: 0; max-width: 480px; font-size: 18px; line-height: 1.55; color: #8FA3B7">Create an account, fund your wallet and join a match in a few taps.</p>
-<div class="rv" style="display: flex; flex-wrap: wrap; gap: 14px">
+<div class="rv cta-btns" style="display: flex; flex-wrap: wrap; gap: 14px">
 <a class="btn" href="#top" style="background: #18C986; color: #000000; font-weight: 600; font-size: 16px; padding: 16px 28px; border-radius: 12px; box-shadow: 0 10px 32px rgba(24,201,134,0.22)">Create account</a>
 <a class="btn" href="#how" style="color: #F5F7FA; font-weight: 600; font-size: 16px; padding: 15px 27px; border-radius: 12px; border: 1px solid #274056">Read how it works</a>
 </div>
 </div>
-<div style="flex: 1 1 340px; min-width: 0; display: flex; justify-content: center; position: relative">
+<div class="cta-right" style="flex: 1 1 340px; min-width: 0; display: flex; justify-content: center; position: relative">
 <div style="position: absolute; inset: 6%; background: radial-gradient(closest-side, rgba(24,201,134,0.28), rgba(24,201,134,0)); pointer-events: none"></div>
-<img class="flt" src="./assets/74d1ed73b53074e1282881e77d13bc7a.png" alt="A gold crown resting on an emerald king piece." style="position: relative; width: min(100%, 400px); height: auto; display: block; filter: drop-shadow(0 24px 40px rgba(0,0,0,0.6))">
+<img class="flt cta-crown" src="./assets/74d1ed73b53074e1282881e77d13bc7a.png" alt="A gold crown resting on an emerald king piece." style="position: relative; width: min(100%, 400px); height: auto; display: block; filter: drop-shadow(0 24px 40px rgba(0,0,0,0.6))">
 </div>
 </div>
 </div>
 
 <!-- FOOTER -->
 <div style="background: #000000; border-top: 1px solid #274056">
-<div style="max-width: 1200px; margin: 0 auto; padding: 36px 24px 48px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px 40px; font-size: 13px; line-height: 1.6; color: #8FA3B7">
-<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<div class="footer-wrap" style="max-width: 1200px; margin: 0 auto; padding: 36px 24px 48px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px 40px; font-size: 13px; line-height: 1.6; color: #8FA3B7">
+<div class="footer-brand" style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
 <span style="color: #F5F7FA; font-weight: 600">DraughtBet</span>
 <span>18+ only. Real money is involved, so play responsibly.</span>
 <span>Licence: [LICENCE NUMBER AND REGULATOR]</span>
@@ -520,10 +612,17 @@ rows: i === faq ? '1fr' : '0fr',
 toggle: () => this.setState({ faq: i === faq ? -1 : i })
 }));
 
+const menuOpen = !!st.menuOpen;
 return {
 cells,
 coins,
 faqItems,
+menuOpen,
+menuClosed: !menuOpen,
+navRightClass: menuOpen ? 'nav-right is-open' : 'nav-right',
+menuExpanded: menuOpen ? 'true' : 'false',
+toggleMenu: () => this.setState({ menuOpen: !menuOpen }),
+closeMenu: () => { if (menuOpen) this.setState({ menuOpen: false }); },
 hasGL: !st.noGL,
 noGL: !!st.noGL,
 stake,
@@ -1155,7 +1254,7 @@ if (!self.reduced) {
 px += (self.mx - px) * 0.04; py += (self.my - py) * 0.04;
 tPos.x += px * 0.6; tPos.y -= py * 0.3;
 }
-const af = Math.min(2.2, Math.max(1, 1.45 / camera.aspect));
+const af = Math.min(2.7, Math.max(1, 1.45 / camera.aspect));
 tPos.sub(tLook).multiplyScalar(af).add(tLook);
 camera.position.copy(tPos);
 camera.lookAt(tLook);
